@@ -1,0 +1,64 @@
+{
+    "summary": {
+        "count": 10,
+        "mean": 64.9,
+        "minimum": 31,
+        "maximum": 91,
+        "branch_averages": {
+            "CSE": 79.5,
+            "ECE": 61,
+            "ME": 49.33
+        }
+    },
+    "students": [
+        {
+            "ID": 1,
+            "Name": "Aman",
+            "Branch": "CSE",
+            "Score": 85,
+            "Status": "Pass"
+        },
+        {
+            "ID": 2,
+            "Name": "Riya",
+            "Branch": "ECE",
+            "Score": 72,
+            "Status": "Pass"
+        },
+        {
+            "ID": 3,
+            "Name": "Karan",
+            "Branch": "CSE",
+            "Score": 91,
+            "Status": "Pass"
+        },
+        {
+            "ID": 5,
+            "Name": "Pooja",
+            "Branch": "ECE",
+            "Score": 66,
+            "Status": "Pass"
+        },
+        {
+            "ID": 6,
+            "Name": "Rahul",
+            "Branch": "CSE",
+            "Score": 54,
+            "Status": "Pass"
+        },
+        {
+            "ID": 7,
+            "Name": "Simran",
+            "Branch": "ME",
+            "Score": 79,
+            "Status": "Pass"
+        },
+        {
+            "ID": 9,
+            "Name": "Meena",
+            "Branch": "CSE",
+            "Score": 88,
+            "Status": "Pass"
+        }
+    ]
+}

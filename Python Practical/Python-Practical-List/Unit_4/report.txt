@@ -1,0 +1,9 @@
+SERVER LOG REPORT
+-----------------
+Total lines: 20
+Total words: 74
+Total characters: 908
+INFO: 12
+WARNING: 4
+ERROR: 4
+Top 5 words: [('info', 12), ('completed', 4), ('warning', 4), ('error', 4), ('server', 3)]
